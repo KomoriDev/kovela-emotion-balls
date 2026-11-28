@@ -1,0 +1,221 @@
+{
+  "item": {
+    "id": "979887660254",
+    "restype": "watchface",
+    "name": "表情球",
+    "description": "## 表情球\n一颗会看你状态换表情的小球。时间、步数、电量、心率，都交给球球来表达\n\n· 表情随状态变：白天专注、23 点后睡觉、低电量疲惫、心率高慌张、步数达标庆祝\n· 像宠物一样：会呼吸、会自己蹦跳张望；点一下会害羞，晃手腕会被甩动\n· 步数珠子：10 颗珠子记录今日步数，每颗 1000 步\n· 充电动画：插上充电器，能量光点被吸进球里\n· 侧放变床头钟（Watch S3 除外）\n· 冒号 / 叠层两种排法，点时间打开设置；支持息屏显示\n\n### 表情规则\n\n| 条件（优先级从高到低） | 表情 |\n|---|---|\n| 电量 ≤ 15% | 15 疲惫 |\n| 心率 ≥ 120 | 17 慌张 |\n| 23:00–06:00 | 00 睡眠 |\n| 步数 ≥ 10000 | 33 任务完成 |\n| 每个整点的第 0 分钟 | 10 开心 |\n| 06–09 / 09–12 / 12–14 / 14–16 / 16–18 / 18–21 / 21–23 点 | 03 好奇 / 16 专注 / 10 开心 / 30 思考中 / 02 待机放空 / 10 开心 / 02 待机放空 |",
+    "preview": [
+      "media/cover.png",
+      "media/preview1.png",
+      "media/preview2.png",
+      "media/preview3.png",
+      "media/disclaimer.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "KomoriDev",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "官网",
+      "url": "https://kovela.komoridevs.icu/",
+      "icon": "globe"
+    },
+    {
+      "title": "官群",
+      "url": "https://qm.qq.com/q/g8RNew3sCQ",
+      "icon": "chats-circle"
+    },
+    {
+      "title": "商品链接",
+      "url": "https://afdian.com/item/e5ca8abaead111f1bd48525400c8052f",
+      "icon": "shopping-cart"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "0.0.1",
+      "file_name": "downloads/979887660254_redmiwatch5_v1.face",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "- 🎉 Hello AstroBox"
+        }
+      ]
+    },
+    "xmrw5xring": {
+      "version": "0.0.1",
+      "file_name": "downloads/979887660254_redmiwatch5_v1.face",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "- 🎉 Hello AstroBox"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "0.0.1",
+      "file_name": "downloads/979887660254_redmiwatch5_v1.face",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "- 🎉 Hello AstroBox"
+        }
+      ]
+    },
+    "xmb10": {
+      "version": "0.0.1",
+      "file_name": "downloads/979887660254_band10_v1.face",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "- 🎉 Hello AstroBox"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "0.0.1",
+      "file_name": "downloads/979887660254_band10_v1.face",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "- 🎉 Hello AstroBox"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "0.0.1",
+      "file_name": "downloads/979887660254_band9pro_v1.face",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "- 🎉 Hello AstroBox"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "0.0.1",
+      "file_name": "downloads/979887660254_band10_v1.face",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "- 🎉 Hello AstroBox"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "0.0.1",
+      "file_name": "downloads/979887660254_band10_v1.face",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "- 🎉 Hello AstroBox"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "0.0.1",
+      "file_name": "downloads/979887660254_band9_v1.face",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "- 🎉 Hello AstroBox"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "0.0.1",
+      "file_name": "downloads/979887660254_band9pro_v1.face",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "- 🎉 Hello AstroBox"
+        }
+      ]
+    },
+    "xmws3": {
+      "version": "0.0.1",
+      "file_name": "downloads/979887660254_watchs3_v1.face",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "- 🎉 Hello AstroBox"
+        }
+      ]
+    },
+    "xmws4xring": {
+      "version": "0.0.1",
+      "file_name": "downloads/979887660254_watchs4_v1.face",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "- 🎉 Hello AstroBox"
+        }
+      ]
+    },
+    "xmws441": {
+      "version": "0.0.1",
+      "file_name": "downloads/979887660254_watchs4_v1.face",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "- 🎉 Hello AstroBox"
+        }
+      ]
+    },
+    "xmws4": {
+      "version": "0.0.1",
+      "file_name": "downloads/979887660254_watchs4_v1.face",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "- 🎉 Hello AstroBox"
+        }
+      ]
+    },
+    "xmws541": {
+      "version": "0.0.1",
+      "file_name": "downloads/979887660254_watchs5_v1.face",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "- 🎉 Hello AstroBox"
+        }
+      ]
+    },
+    "xmws5": {
+      "version": "0.0.1",
+      "file_name": "downloads/979887660254_watchs5_v1.face",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "- 🎉 Hello AstroBox"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
