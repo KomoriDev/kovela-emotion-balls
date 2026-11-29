@@ -38,33 +38,15 @@
     }
   ],
   "downloads": {
-    "xmrw5": {
-      "version": "0.0.1",
-      "file_name": "downloads/979887660254_redmiwatch5_v1.face",
-      "versionCode": 1,
-      "updatelogs": [
-        {
-          "version": "0.0.1",
-          "content": "- 🎉 Hello AstroBox"
-        }
-      ]
-    },
-    "xmrw5xring": {
-      "version": "0.0.1",
-      "file_name": "downloads/979887660254_redmiwatch5_v1.face",
-      "versionCode": 1,
-      "updatelogs": [
-        {
-          "version": "0.0.1",
-          "content": "- 🎉 Hello AstroBox"
-        }
-      ]
-    },
     "xmrw6": {
-      "version": "0.0.1",
-      "file_name": "downloads/979887660254_redmiwatch5_v1.face",
-      "versionCode": 1,
+      "version": "0.0.2",
+      "file_name": "downloads/979887660254_redmiwatch6_v2.face",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "0.0.2",
+          "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
+        },
         {
           "version": "0.0.1",
           "content": "- 🎉 Hello AstroBox"
@@ -72,10 +54,14 @@
       ]
     },
     "xmb10": {
-      "version": "0.0.1",
-      "file_name": "downloads/979887660254_band10_v1.face",
-      "versionCode": 1,
+      "version": "0.0.2",
+      "file_name": "downloads/979887660254_band10_v2.face",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "0.0.2",
+          "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
+        },
         {
           "version": "0.0.1",
           "content": "- 🎉 Hello AstroBox"
@@ -83,10 +69,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "0.0.1",
-      "file_name": "downloads/979887660254_band10_v1.face",
-      "versionCode": 1,
+      "version": "0.0.2",
+      "file_name": "downloads/979887660254_band10_v2.face",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "0.0.2",
+          "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
+        },
         {
           "version": "0.0.1",
           "content": "- 🎉 Hello AstroBox"
@@ -94,10 +84,14 @@
       ]
     },
     "xmb10p": {
-      "version": "0.0.1",
-      "file_name": "downloads/979887660254_band9pro_v1.face",
-      "versionCode": 1,
+      "version": "0.0.2",
+      "file_name": "downloads/979887660254_band9pro_v2.face",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "0.0.2",
+          "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
+        },
         {
           "version": "0.0.1",
           "content": "- 🎉 Hello AstroBox"
@@ -105,10 +99,14 @@
       ]
     },
     "xmb11": {
-      "version": "0.0.1",
-      "file_name": "downloads/979887660254_band10_v1.face",
-      "versionCode": 1,
+      "version": "0.0.2",
+      "file_name": "downloads/979887660254_band10_v2.face",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "0.0.2",
+          "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
+        },
         {
           "version": "0.0.1",
           "content": "- 🎉 Hello AstroBox"
@@ -116,10 +114,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "0.0.1",
-      "file_name": "downloads/979887660254_band10_v1.face",
-      "versionCode": 1,
+      "version": "0.0.2",
+      "file_name": "downloads/979887660254_band10_v2.face",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "0.0.2",
+          "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
+        },
         {
           "version": "0.0.1",
           "content": "- 🎉 Hello AstroBox"
@@ -127,10 +129,14 @@
       ]
     },
     "xmb9": {
-      "version": "0.0.1",
-      "file_name": "downloads/979887660254_band9_v1.face",
-      "versionCode": 1,
+      "version": "0.0.2",
+      "file_name": "downloads/979887660254_band9_v2.face",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "0.0.2",
+          "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
+        },
         {
           "version": "0.0.1",
           "content": "- 🎉 Hello AstroBox"
@@ -138,10 +144,14 @@
       ]
     },
     "xmb9p": {
-      "version": "0.0.1",
-      "file_name": "downloads/979887660254_band9pro_v1.face",
-      "versionCode": 1,
+      "version": "0.0.2",
+      "file_name": "downloads/979887660254_band9pro_v2.face",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "0.0.2",
+          "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
+        },
         {
           "version": "0.0.1",
           "content": "- 🎉 Hello AstroBox"
@@ -149,10 +159,14 @@
       ]
     },
     "xmws3": {
-      "version": "0.0.1",
-      "file_name": "downloads/979887660254_watchs3_v1.face",
-      "versionCode": 1,
+      "version": "0.0.2",
+      "file_name": "downloads/979887660254_watchs3_v2.face",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "0.0.2",
+          "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
+        },
         {
           "version": "0.0.1",
           "content": "- 🎉 Hello AstroBox"
@@ -160,10 +174,14 @@
       ]
     },
     "xmws4xring": {
-      "version": "0.0.1",
-      "file_name": "downloads/979887660254_watchs4_v1.face",
-      "versionCode": 1,
+      "version": "0.0.2",
+      "file_name": "downloads/979887660254_watchs4_v2.face",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "0.0.2",
+          "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
+        },
         {
           "version": "0.0.1",
           "content": "- 🎉 Hello AstroBox"
@@ -171,10 +189,14 @@
       ]
     },
     "xmws441": {
-      "version": "0.0.1",
-      "file_name": "downloads/979887660254_watchs4_v1.face",
-      "versionCode": 1,
+      "version": "0.0.2",
+      "file_name": "downloads/979887660254_watchs4_v2.face",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "0.0.2",
+          "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
+        },
         {
           "version": "0.0.1",
           "content": "- 🎉 Hello AstroBox"
@@ -182,10 +204,14 @@
       ]
     },
     "xmws4": {
-      "version": "0.0.1",
-      "file_name": "downloads/979887660254_watchs4_v1.face",
-      "versionCode": 1,
+      "version": "0.0.2",
+      "file_name": "downloads/979887660254_watchs4_v2.face",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "0.0.2",
+          "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
+        },
         {
           "version": "0.0.1",
           "content": "- 🎉 Hello AstroBox"
@@ -193,10 +219,14 @@
       ]
     },
     "xmws541": {
-      "version": "0.0.1",
-      "file_name": "downloads/979887660254_watchs5_v1.face",
-      "versionCode": 1,
+      "version": "0.0.2",
+      "file_name": "downloads/979887660254_watchs5_v2.face",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "0.0.2",
+          "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
+        },
         {
           "version": "0.0.1",
           "content": "- 🎉 Hello AstroBox"
@@ -204,10 +234,14 @@
       ]
     },
     "xmws5": {
-      "version": "0.0.1",
-      "file_name": "downloads/979887660254_watchs5_v1.face",
-      "versionCode": 1,
+      "version": "0.0.2",
+      "file_name": "downloads/979887660254_watchs5_v2.face",
+      "versionCode": 2,
       "updatelogs": [
+        {
+          "version": "0.0.2",
+          "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
+        },
         {
           "version": "0.0.1",
           "content": "- 🎉 Hello AstroBox"
