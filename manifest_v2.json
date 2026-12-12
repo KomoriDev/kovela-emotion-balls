@@ -39,10 +39,14 @@
   ],
   "downloads": {
     "xmrw6": {
-      "version": "0.0.2",
-      "file_name": "downloads/979887660254_redmiwatch6_v2.face",
-      "versionCode": 2,
+      "version": "0.0.3",
+      "file_name": "downloads/979887660254_redmiwatch6_v3.face",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "0.0.3",
+          "content": "- ⚡️ 优化 Xiaomi Watch S5 46 mm 小球动效，倾斜和弹跳更流畅\n - 🐛 修复 Xiaomi Watch S5 设置页文字和图标不显示\n - 🐛 修复 REDMI Watch 6 重力方向错误和自动横屏失效"
+        },
         {
           "version": "0.0.2",
           "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
@@ -54,10 +58,14 @@
       ]
     },
     "xmb10": {
-      "version": "0.0.2",
-      "file_name": "downloads/979887660254_band10_v2.face",
-      "versionCode": 2,
+      "version": "0.0.3",
+      "file_name": "downloads/979887660254_band10_v3.face",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "0.0.3",
+          "content": "- ⚡️ 优化 Xiaomi Watch S5 46 mm 小球动效，倾斜和弹跳更流畅\n - 🐛 修复 Xiaomi Watch S5 设置页文字和图标不显示\n - 🐛 修复 REDMI Watch 6 重力方向错误和自动横屏失效"
+        },
         {
           "version": "0.0.2",
           "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
@@ -69,10 +77,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "0.0.2",
-      "file_name": "downloads/979887660254_band10_v2.face",
-      "versionCode": 2,
+      "version": "0.0.3",
+      "file_name": "downloads/979887660254_band10_v3.face",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "0.0.3",
+          "content": "- ⚡️ 优化 Xiaomi Watch S5 46 mm 小球动效，倾斜和弹跳更流畅\n - 🐛 修复 Xiaomi Watch S5 设置页文字和图标不显示\n - 🐛 修复 REDMI Watch 6 重力方向错误和自动横屏失效"
+        },
         {
           "version": "0.0.2",
           "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
@@ -84,10 +96,14 @@
       ]
     },
     "xmb10p": {
-      "version": "0.0.2",
-      "file_name": "downloads/979887660254_band9pro_v2.face",
-      "versionCode": 2,
+      "version": "0.0.3",
+      "file_name": "downloads/979887660254_band9pro_v3.face",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "0.0.3",
+          "content": "- ⚡️ 优化 Xiaomi Watch S5 46 mm 小球动效，倾斜和弹跳更流畅\n - 🐛 修复 Xiaomi Watch S5 设置页文字和图标不显示\n - 🐛 修复 REDMI Watch 6 重力方向错误和自动横屏失效"
+        },
         {
           "version": "0.0.2",
           "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
@@ -99,10 +115,14 @@
       ]
     },
     "xmb11": {
-      "version": "0.0.2",
-      "file_name": "downloads/979887660254_band10_v2.face",
-      "versionCode": 2,
+      "version": "0.0.3",
+      "file_name": "downloads/979887660254_band10_v3.face",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "0.0.3",
+          "content": "- ⚡️ 优化 Xiaomi Watch S5 46 mm 小球动效，倾斜和弹跳更流畅\n - 🐛 修复 Xiaomi Watch S5 设置页文字和图标不显示\n - 🐛 修复 REDMI Watch 6 重力方向错误和自动横屏失效"
+        },
         {
           "version": "0.0.2",
           "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
@@ -114,10 +134,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "0.0.2",
-      "file_name": "downloads/979887660254_band10_v2.face",
-      "versionCode": 2,
+      "version": "0.0.3",
+      "file_name": "downloads/979887660254_band10_v3.face",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "0.0.3",
+          "content": "- ⚡️ 优化 Xiaomi Watch S5 46 mm 小球动效，倾斜和弹跳更流畅\n - 🐛 修复 Xiaomi Watch S5 设置页文字和图标不显示\n - 🐛 修复 REDMI Watch 6 重力方向错误和自动横屏失效"
+        },
         {
           "version": "0.0.2",
           "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
@@ -129,10 +153,14 @@
       ]
     },
     "xmb9": {
-      "version": "0.0.2",
-      "file_name": "downloads/979887660254_band9_v2.face",
-      "versionCode": 2,
+      "version": "0.0.3",
+      "file_name": "downloads/979887660254_band9_v3.face",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "0.0.3",
+          "content": "- ⚡️ 优化 Xiaomi Watch S5 46 mm 小球动效，倾斜和弹跳更流畅\n - 🐛 修复 Xiaomi Watch S5 设置页文字和图标不显示\n - 🐛 修复 REDMI Watch 6 重力方向错误和自动横屏失效"
+        },
         {
           "version": "0.0.2",
           "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
@@ -144,10 +172,14 @@
       ]
     },
     "xmb9p": {
-      "version": "0.0.2",
-      "file_name": "downloads/979887660254_band9pro_v2.face",
-      "versionCode": 2,
+      "version": "0.0.3",
+      "file_name": "downloads/979887660254_band9pro_v3.face",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "0.0.3",
+          "content": "- ⚡️ 优化 Xiaomi Watch S5 46 mm 小球动效，倾斜和弹跳更流畅\n - 🐛 修复 Xiaomi Watch S5 设置页文字和图标不显示\n - 🐛 修复 REDMI Watch 6 重力方向错误和自动横屏失效"
+        },
         {
           "version": "0.0.2",
           "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
@@ -159,10 +191,14 @@
       ]
     },
     "xmws3": {
-      "version": "0.0.2",
-      "file_name": "downloads/979887660254_watchs3_v2.face",
-      "versionCode": 2,
+      "version": "0.0.3",
+      "file_name": "downloads/979887660254_watchs3_v3.face",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "0.0.3",
+          "content": "- ⚡️ 优化 Xiaomi Watch S5 46 mm 小球动效，倾斜和弹跳更流畅\n - 🐛 修复 Xiaomi Watch S5 设置页文字和图标不显示\n - 🐛 修复 REDMI Watch 6 重力方向错误和自动横屏失效"
+        },
         {
           "version": "0.0.2",
           "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
@@ -174,10 +210,14 @@
       ]
     },
     "xmws4xring": {
-      "version": "0.0.2",
-      "file_name": "downloads/979887660254_watchs4_v2.face",
-      "versionCode": 2,
+      "version": "0.0.3",
+      "file_name": "downloads/979887660254_watchs4_v3.face",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "0.0.3",
+          "content": "- ⚡️ 优化 Xiaomi Watch S5 46 mm 小球动效，倾斜和弹跳更流畅\n - 🐛 修复 Xiaomi Watch S5 设置页文字和图标不显示\n - 🐛 修复 REDMI Watch 6 重力方向错误和自动横屏失效"
+        },
         {
           "version": "0.0.2",
           "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
@@ -189,10 +229,14 @@
       ]
     },
     "xmws441": {
-      "version": "0.0.2",
-      "file_name": "downloads/979887660254_watchs4_v2.face",
-      "versionCode": 2,
+      "version": "0.0.3",
+      "file_name": "downloads/979887660254_watchs4_v3.face",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "0.0.3",
+          "content": "- ⚡️ 优化 Xiaomi Watch S5 46 mm 小球动效，倾斜和弹跳更流畅\n - 🐛 修复 Xiaomi Watch S5 设置页文字和图标不显示\n - 🐛 修复 REDMI Watch 6 重力方向错误和自动横屏失效"
+        },
         {
           "version": "0.0.2",
           "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
@@ -204,10 +248,14 @@
       ]
     },
     "xmws4": {
-      "version": "0.0.2",
-      "file_name": "downloads/979887660254_watchs4_v2.face",
-      "versionCode": 2,
+      "version": "0.0.3",
+      "file_name": "downloads/979887660254_watchs4_v3.face",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "0.0.3",
+          "content": "- ⚡️ 优化 Xiaomi Watch S5 46 mm 小球动效，倾斜和弹跳更流畅\n - 🐛 修复 Xiaomi Watch S5 设置页文字和图标不显示\n - 🐛 修复 REDMI Watch 6 重力方向错误和自动横屏失效"
+        },
         {
           "version": "0.0.2",
           "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
@@ -219,10 +267,14 @@
       ]
     },
     "xmws541": {
-      "version": "0.0.2",
-      "file_name": "downloads/979887660254_watchs5_v2.face",
-      "versionCode": 2,
+      "version": "0.0.3",
+      "file_name": "downloads/979887660254_watchs5_v3.face",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "0.0.3",
+          "content": "- ⚡️ 优化 Xiaomi Watch S5 46 mm 小球动效，倾斜和弹跳更流畅\n - 🐛 修复 Xiaomi Watch S5 设置页文字和图标不显示\n - 🐛 修复 REDMI Watch 6 重力方向错误和自动横屏失效"
+        },
         {
           "version": "0.0.2",
           "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
@@ -234,10 +286,14 @@
       ]
     },
     "xmws5": {
-      "version": "0.0.2",
-      "file_name": "downloads/979887660254_watchs5_v2.face",
-      "versionCode": 2,
+      "version": "0.0.3",
+      "file_name": "downloads/979887660254_watchs5_v3.face",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "0.0.3",
+          "content": "- ⚡️ 优化 Xiaomi Watch S5 46 mm 小球动效，倾斜和弹跳更流畅\n - 🐛 修复 Xiaomi Watch S5 设置页文字和图标不显示\n - 🐛 修复 REDMI Watch 6 重力方向错误和自动横屏失效"
+        },
         {
           "version": "0.0.2",
           "content": "- 🔥 移除 REDMI Watch 5 / 5 eSIM\n- ⚡️ 表盘包缩小 35–70 %\n- 🐛 修复手环 10 / 11 无法显示息屏的问题\n- 💄 优化 Pro 系列和手表系列显示，减小空白区域"
